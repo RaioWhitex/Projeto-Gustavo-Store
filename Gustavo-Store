@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gustavo Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+    <div class="header-section">
+    <header>
+        <img src="./Img/logo.svg" alt="">
+        <nav>
+            <a href="#">Games</a>
+            <a href="#">Browse games</a>
+            <a href="#">Store</a>
+        </nav>
+        <div class="btns">
+            <a href="#">Sing Up</a>
+            <a href="#">Login</a> 
+        </div>
+    </header>
+    <section id="hero">
+        <h1>Multiversus</h1>
+        <p>Now officially free to play for all xbox users</p>
+        <a href="#">Get in now!</a>
+    </section>
+    </div>
+</body>
+</html>
